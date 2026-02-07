@@ -1,0 +1,79 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+/* Variable define in css */
+:root{
+    --bg:#fafbfc;
+    --text:#111827;
+    --ecom-them:#0d9488;
+    --ecom-dark:#0d5c55;
+    --surface:#ffffff;
+    --shadow:0px 1px 2px rgba(0,0,0,0,0.5);
+    --border:#0ef1df;
+    --textcolor:#15e0cf;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 32px;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.navbar-left .logo{
+    font-size:1.5cm;
+    font-weight: 700;
+    color: var(--textcolor);
+    letter-spacing: -0.19em;
+}
+.navbar-left .logo:hover{
+    color: var(--ecom-dark);
+}
+.navbar-right{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+.menu-bar{
+    display: flex;
+    list-style: none;
+    gap: 6px;
+}
+.menu-bar li{
+    padding: 10px 16px;
+    font-size: 0.9rem;
+    font-weight: 500px;
+    cursor: pointer;
+    color: var(--textcolor);
+}
+.menu-bar li:hover{
+    color: var(--ecom-dark);
+    background-color: rgba(15,118,110,8.08);
+}
+.search-bar{
+    position: relative;
+}
+.search-bar input{
+    padding: 12px 18px 12px 16px;
+    border-radius: 1px solid var(--border);
+    border-radius: 999px;
+    width: 240px;
+    font-size: 0.9375rem;
+    background: var(--bg);
+}
